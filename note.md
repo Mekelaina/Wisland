@@ -10,6 +10,8 @@ wislaedenni - lady of wis
 ye koehshunth wislaedenni ishi lib di
 
 ye koehshunth lib di wislaedenni ishi
+
+/je ˈko͡ʊʰʃunθ  lib di. ˈwisˌlɛ͡idɛni ˈiʃi/
 ```
 
 poetic order, sounding hymnal or artistic to a native speaker
